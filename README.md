@@ -1,0 +1,1 @@
+Sentinel Engine is a C++ threat analytics pipeline that uses hardware-driven multi-threading for fast log scanning. It offers efficient binary searches and logarithmic scaling to calculate device risk percentages.
